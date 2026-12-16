@@ -1,0 +1,6 @@
+location,date,pm25_pred_next_day,aqi_category
+Tokyo,2026-12-17,63.18483750000009,Unhealthy
+Hallstat,2026-12-17,35.682254166666674,Unhealthy for Sensitive Groups
+Banglore,2026-12-17,32.75287083333335,Moderate
+Amsterdam,2026-12-17,66.08269583333326,Unhealthy
+Zurich,2026-12-17,62.99185416666677,Unhealthy
